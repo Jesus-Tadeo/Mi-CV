@@ -4,20 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV | Jesús Tadeo Ramírez Andrade</title>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --navy: #0f1f3d;
       --blue: #1a56db;
       --sky: #60a5fa;
       --accent: #f59e0b;
-      --light: #f0f4ff;
-      --muted: #64748b;
+      --light: #f4f7fc;
+      --muted: #475569;
       --white: #ffffff;
       --border: #dbe4f3;
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
     body {
       font-family: 'DM Sans', sans-serif;
@@ -25,41 +29,41 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 30px 20px;
+      padding: 24px 16px;
       min-height: 100vh;
     }
 
     .no-print {
-      margin-bottom: 20px;
+      margin-bottom: 16px;
       display: flex;
       gap: 12px;
     }
 
     .btn {
       background: var(--accent);
-      color: #1a1a1a;
+      color: #111827;
       padding: 10px 22px;
       border-radius: 6px;
       border: none;
       font-weight: 700;
       font-family: 'DM Sans', sans-serif;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       cursor: pointer;
       letter-spacing: 0.03em;
-      box-shadow: 0 4px 14px rgba(245,158,11,0.4);
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4);
       transition: transform 0.15s, box-shadow 0.15s;
     }
 
     .btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(245,158,11,0.5);
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.5);
     }
 
     /* === PAPER === */
     .paper {
       background: var(--white);
       width: 820px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -68,7 +72,7 @@
     /* === TOP BANNER === */
     .banner {
       background: var(--navy);
-      padding: 22px 34px 20px;
+      padding: 20px 32px 18px;
       position: relative;
       overflow: hidden;
     }
@@ -81,7 +85,7 @@
       width: 220px;
       height: 220px;
       border-radius: 50%;
-      background: rgba(96,165,250,0.12);
+      background: rgba(96, 165, 250, 0.12);
     }
 
     .banner::after {
@@ -92,7 +96,7 @@
       width: 120px;
       height: 120px;
       border-radius: 50%;
-      background: rgba(245,158,11,0.1);
+      background: rgba(245, 158, 11, 0.1);
     }
 
     .banner-inner {
@@ -102,7 +106,7 @@
 
     .name {
       font-family: 'DM Serif Display', serif;
-      font-size: 2rem;
+      font-size: 1.95rem;
       color: var(--white);
       line-height: 1.1;
       letter-spacing: 0.01em;
@@ -113,34 +117,33 @@
     }
 
     .tagline {
-      margin-top: 7px;
-      color: #94a3b8;
-      font-size: 0.78rem;
+      margin-top: 6px;
+      color: #cbd5e1;
+      font-size: 0.75rem;
       font-weight: 400;
-      max-width: 560px;
-      line-height: 1.55;
+      max-width: 680px;
+      line-height: 1.45;
     }
 
     .contact-bar {
-      margin-top: 12px;
+      margin-top: 10px;
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 13px;
+      gap: 6px 14px;
     }
 
     .contact-item {
       display: flex;
       align-items: center;
       gap: 6px;
-      color: #cbd5e1;
+      color: #e2e8f0;
       font-size: 0.68rem;
       font-weight: 500;
-      letter-spacing: 0.01em;
     }
 
     .contact-item .dot {
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
       background: var(--accent);
       flex-shrink: 0;
@@ -149,25 +152,24 @@
     /* === BODY GRID === */
     .body {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 250px;
-      min-height: 0;
+      grid-template-columns: minmax(0, 1.45fr) 265px;
     }
 
     /* === LEFT MAIN === */
     .main {
-      padding: 23px 27px 20px 34px;
+      padding: 18px 24px 18px 32px;
       border-right: 1px solid var(--border);
     }
 
     /* === RIGHT SIDEBAR === */
     .sidebar {
       background: var(--light);
-      padding: 23px 20px;
+      padding: 18px 20px;
     }
 
     /* === SECTIONS === */
     .section {
-      margin-bottom: 17px;
+      margin-bottom: 14px;
     }
 
     .section:last-child {
@@ -176,14 +178,14 @@
 
     .section-title {
       font-family: 'DM Serif Display', serif;
-      font-size: 0.7rem;
-      letter-spacing: 0.18em;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--blue);
-      margin-bottom: 9px;
+      margin-bottom: 8px;
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
     }
 
     .section-title::after {
@@ -195,10 +197,14 @@
 
     /* === EXPERIENCE ITEMS === */
     .exp-item {
-      margin-bottom: 8px;
-      padding-left: 12px;
+      margin-bottom: 9px;
+      padding-left: 11px;
       border-left: 2px solid var(--border);
       position: relative;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
     }
 
     .exp-item::before {
@@ -214,44 +220,48 @@
 
     .exp-title {
       font-weight: 700;
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       color: var(--navy);
-      line-height: 1.3;
+      line-height: 1.25;
     }
 
     .exp-meta {
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       color: var(--blue);
       font-weight: 600;
-      margin: 3px 0 6px;
+      margin: 2px 0 4px;
     }
 
     .exp-desc {
-      font-size: 0.71rem;
-      color: #475569;
+      font-size: 0.69rem;
+      color: #334155;
       line-height: 1.35;
     }
 
     /* === EDUCATION ITEMS === */
     .edu-item {
-      margin-bottom: 10px;
+      margin-bottom: 8px;
+    }
+
+    .edu-item:last-child {
+      margin-bottom: 0;
     }
 
     .edu-title {
       font-weight: 700;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       color: var(--navy);
     }
 
     .edu-sub {
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       color: var(--blue);
       font-weight: 600;
-      margin: 3px 0 4px;
+      margin: 1px 0 3px;
     }
 
     .edu-desc {
-      font-size: 0.69rem;
+      font-size: 0.68rem;
       color: var(--muted);
       line-height: 1.3;
     }
@@ -269,107 +279,273 @@
     .project-card {
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      margin-bottom: 7px;
+      border-radius: 6px;
+      padding: 7px 9px;
+      margin-bottom: 6px;
+    }
+
+    .project-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3px;
+      gap: 4px;
     }
 
     .project-name {
       font-weight: 700;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--navy);
-      margin-bottom: 4px;
     }
 
     .project-tag {
       display: inline-block;
       background: var(--navy);
       color: var(--sky);
-      font-size: 0.57rem;
+      font-size: 0.55rem;
       font-weight: 600;
-      padding: 2px 7px;
-      border-radius: 30px;
-      letter-spacing: 0.05em;
-      margin-bottom: 6px;
+      padding: 1.5px 6px;
+      border-radius: 20px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
     }
 
     .project-desc {
-      font-size: 0.68rem;
-      color: #475569;
+      font-size: 0.66rem;
+      color: #334155;
       line-height: 1.3;
     }
 
     /* === SKILLS === */
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
     .skill-chip {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: 30px;
-      padding: 4px 12px;
-      font-size: 0.68rem;
+      border-radius: 20px;
+      padding: 3px 9px;
+      font-size: 0.64rem;
       font-weight: 600;
       color: var(--navy);
-      margin: 0 3px 4px 0;
     }
 
     .skill-chip .bar {
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
       background: var(--blue);
     }
 
-    /* === EXTRA === */
+    /* === CERTIFICATIONS & EXTRA === */
     .extra-item {
-      margin-bottom: 8px;
+      margin-bottom: 6px;
+    }
+
+    .extra-item:last-child {
+      margin-bottom: 0;
     }
 
     .extra-title {
       font-weight: 700;
-      font-size: 0.72rem;
+      font-size: 0.69rem;
       color: var(--navy);
-      margin-bottom: 5px;
+      margin-bottom: 2px;
     }
 
     .extra-value {
       display: flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.68rem;
-      color: #475569;
+      align-items: flex-start;
+      gap: 5px;
+      font-size: 0.66rem;
+      color: #334155;
       font-weight: 500;
+      line-height: 1.3;
+      margin-bottom: 2px;
     }
 
     .extra-value::before {
       content: '▸';
       color: var(--accent);
-      font-size: 0.7rem;
+      font-size: 0.68rem;
+      line-height: 1.2;
     }
 
-    /* === PRINT === */
+    /* === PRINT (ESTILO CLARO Y TEXTO EN NEGRO DE ALTO CONTRASTE) === */
     @media print {
-      @page { size: A4 portrait; margin: 7mm; }
-      html, body {
-        background: white;
-        padding: 0;
+      @page {
+        size: letter portrait;
         margin: 0;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      html, body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
         width: 100%;
         min-height: 0;
       }
-      body { display: block; }
-      .paper {
-        box-shadow: none;
-        width: 820px;
-        max-width: none;
-        overflow: hidden;
-        zoom: 0.82;
-        break-inside: avoid;
-        page-break-inside: avoid;
+
+      body {
+        display: block;
       }
-      .body { min-height: 0; }
-      .no-print { display: none !important; }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .paper {
+        box-shadow: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 10mm 11mm !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+
+      /* Banner limpio y en negro */
+      .banner {
+        background: #ffffff !important;
+        padding: 0 0 10px 0 !important;
+        border-bottom: 2px solid #000000 !important;
+      }
+
+      .banner::before,
+      .banner::after {
+        display: none !important;
+      }
+
+      .name {
+        color: #000000 !important;
+        font-size: 1.85rem !important;
+      }
+
+      .name span {
+        color: #000000 !important;
+      }
+
+      .tagline {
+        color: #111827 !important;
+        max-width: 100% !important;
+        font-size: 0.74rem !important;
+      }
+
+      .contact-item {
+        color: #000000 !important;
+        font-weight: 600 !important;
+      }
+
+      .contact-item .dot {
+        background: #000000 !important;
+      }
+
+      /* Cuerpo y columnas */
+      .body {
+        grid-template-columns: minmax(0, 1.48fr) 245px !important;
+        margin-top: 10px !important;
+      }
+
+      .main {
+        padding: 4px 18px 0 0 !important;
+        border-right: 1px solid #cbd5e1 !important;
+      }
+
+      .sidebar {
+        background: #ffffff !important;
+        padding: 4px 0 0 16px !important;
+      }
+
+      .section {
+        margin-bottom: 11px !important;
+      }
+
+      .section-title,
+      .sidebar .section-title {
+        color: #000000 !important;
+        font-weight: 700 !important;
+        margin-bottom: 6px !important;
+      }
+
+      .section-title::after,
+      .sidebar .section-title::after {
+        background: #94a3b8 !important;
+      }
+
+      /* Textos en negro */
+      .exp-item {
+        border-left: 1.5px solid #000000 !important;
+        margin-bottom: 7px !important;
+      }
+
+      .exp-item::before {
+        background: #000000 !important;
+      }
+
+      .exp-title,
+      .edu-title,
+      .project-name,
+      .extra-title {
+        color: #000000 !important;
+      }
+
+      .exp-meta,
+      .edu-sub {
+        color: #1f2937 !important;
+        font-weight: 700 !important;
+      }
+
+      .exp-desc,
+      .edu-desc,
+      .project-desc,
+      .extra-value {
+        color: #111827 !important;
+      }
+
+      /* Tarjetas y etiquetas minimalistas para impresión */
+      .project-card {
+        background: #ffffff !important;
+        border: 1px solid #94a3b8 !important;
+        padding: 6px 8px !important;
+        margin-bottom: 5px !important;
+      }
+
+      .project-tag {
+        background: #f1f5f9 !important;
+        color: #000000 !important;
+        border: 1px solid #64748b !important;
+      }
+
+      .skill-chip {
+        background: #ffffff !important;
+        border: 1px solid #64748b !important;
+        color: #000000 !important;
+        padding: 2px 8px !important;
+      }
+
+      .skill-chip .bar {
+        background: #000000 !important;
+      }
+
+      .extra-value::before {
+        color: #000000 !important;
+      }
+
       .section, .exp-item, .edu-item, .project-card {
         break-inside: avoid;
         page-break-inside: avoid;
@@ -389,9 +565,9 @@
     <div class="banner">
       <div class="banner-inner">
         <h1 class="name">Jesús Tadeo <span>Ramírez Andrade</span></h1>
-        <p class="tagline">Estudiante de Ingeniería en Sistemas apasionado por el desarrollo móvil y la resolución de problemas técnicos. Experiencia creando soluciones digitales desde cero con Java y Flutter, y mantenimiento de infraestructura IT.</p>
+        <p class="tagline">Estudiante de Ingeniería en Sistemas Computacionales con experiencia en desarrollo móvil y web (Java, Flutter, Python), gestión de bases de datos y soporte técnico de infraestructura IT. Enfocado en resolver problemas técnicos y crear soluciones funcionales de principio a fin.</p>
         <div class="contact-bar">
-          <div class="contact-item"><span class="dot"></span> Ocotlán, Jalisco</div>
+          <div class="contact-item"><span class="dot"></span> Ocotlán, Jalisco, México</div>
           <div class="contact-item"><span class="dot"></span> (+52) 33-2744-7754</div>
           <div class="contact-item"><span class="dot"></span> jesustadeoramirezandrade890@gmail.com</div>
           <div class="contact-item"><span class="dot"></span> linkedin.com/in/jesus-tadeo-ramirez-andrade-9500aa376</div>
@@ -411,20 +587,26 @@
 
           <div class="exp-item">
             <div class="exp-title">Residente de Soporte IT e Infraestructura de Red</div>
-            <div class="exp-meta">H. Ayuntamiento de Ocotlán (Área de Innovación)</div>
-            <div class="exp-desc">Auditoría, mapeo lógico/físico de la red LAN y reasignación de rangos IP. Estandarización de nomenclaturas de equipos departamentales y mantenimiento preventivo/correctivo de hardware institucional.</div>
+            <div class="exp-meta">H. Ayuntamiento de Ocotlán (Área de Innovación) · Actualidad</div>
+            <div class="exp-desc">Auditoría y mapeo lógico/físico de la red LAN, reasignación de rangos IP, estandarización de nomenclaturas de equipos departamentales y mantenimiento preventivo/correctivo de hardware institucional.</div>
           </div>
 
           <div class="exp-item">
-            <div class="exp-title">Soporte Técnico y Mantenimiento</div>
+            <div class="exp-title">Soporte Técnico y Mantenimiento de Cómputo</div>
             <div class="exp-meta">Independiente · Ocotlán, Jalisco</div>
-            <div class="exp-desc">Mantenimiento preventivo y correctivo de equipos de cómputo. Instalación de sistemas operativos Windows, Office y configuración de software para clientes particulares.</div>
+            <div class="exp-desc">Diagnóstico, mantenimiento preventivo y correctivo de equipos de cómputo. Instalación de sistemas operativos Windows, paquetería Office y configuración de software para clientes particulares.</div>
           </div>
 
           <div class="exp-item">
             <div class="exp-title">Testing — Área de Frontend</div>
-            <div class="exp-meta">Revisión y control de calidad</div>
+            <div class="exp-meta">Revisión y Control de Calidad</div>
             <div class="exp-desc">Revisión normativa de diseño de interfaces de usuario; ejecución de pruebas automatizadas y verificación del cumplimiento de estándares de calidad y accesibilidad.</div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-title">Atención a Clientes y Ventas</div>
+            <div class="exp-meta">Mundo Digital Anime Playeras · 01/2020 – Actualidad</div>
+            <div class="exp-desc">Asesoría personalizada en venta de electrónica y accesorios, soporte técnico básico en respaldo y grabación de medios digitales (USB), gestión de inventario y trato directo con el cliente.</div>
           </div>
         </div>
 
@@ -434,20 +616,20 @@
 
           <div class="edu-item">
             <div class="edu-title">Instituto Tecnológico de Ocotlán</div>
-            <div class="edu-sub">Ingeniería en Sistemas Computacionales · 2022 – Actualidad</div>
-            <div class="edu-desc">Enfocado en desarrollo de software, arquitectura de sistemas y programación orientada a objetos.</div>
+            <div class="edu-sub">Ingeniería en Sistemas Computacionales · 08/2021 – Actualidad</div>
+            <div class="edu-desc">Especialización en desarrollo de software, arquitectura de sistemas, redes y programación orientada a objetos.</div>
           </div>
 
           <div class="edu-item">
             <div class="edu-title">CBTis No. 49</div>
-            <div class="edu-sub">Técnico en Programación · 2019 – 2022</div>
-            <div class="edu-desc">Formación en lógica de programación y desarrollo de sistemas de información.</div>
+            <div class="edu-sub">Técnico en Programación · 08/2019 – 05/2022</div>
+            <div class="edu-desc">Formación en lógica de programación, bases de datos y desarrollo de sistemas de información.</div>
           </div>
 
           <div class="edu-item">
             <div class="edu-title">Escuela Secundaria Técnica No. 42</div>
             <div class="edu-sub">Técnico Contador · 2016 – 2019</div>
-            <div class="edu-desc">Formación técnica en contabilidad básica y administración.</div>
+            <div class="edu-desc">Formación técnica en contabilidad básica, registros financieros y administración.</div>
           </div>
         </div>
 
@@ -461,49 +643,60 @@
           <div class="section-title">Proyectos</div>
 
           <div class="project-card">
-            <div class="project-name">PetHealth</div>
-            <span class="project-tag">Java · Firebase</span>
-            <div class="project-desc">App móvil con recordatorios médicos, historial clínico y geolocalización para mascotas.</div>
+            <div class="project-header">
+              <div class="project-name">PetHealth</div>
+              <span class="project-tag">Java · Firebase</span>
+            </div>
+            <div class="project-desc">App móvil para cuidado de mascotas con historial clínico, recordatorios médicos, mensajería y mapa interactivo de veterinarias en Ocotlán.</div>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Sistema para Marisquería</div>
-            <span class="project-tag">Java · PDF</span>
-            <div class="project-desc">Automatización de pedidos, control de cocina y generación de reportes de venta en PDF.</div>
+            <div class="project-header">
+              <div class="project-name">Catálogo Digital</div>
+              <span class="project-tag">Flutter · Supabase</span>
+            </div>
+            <div class="project-desc">Tienda y catálogo web dinámico gestionado mediante JSON y Supabase para almacenamiento en tiempo real de productos e imágenes.</div>
           </div>
 
           <div class="project-card">
-            <div class="project-name">Catálogo Digital</div>
-            <span class="project-tag">Flutter · Web</span>
-            <div class="project-desc">Página web interactiva con catálogo de productos dinámico y navegación fluida.</div>
+            <div class="project-header">
+              <div class="project-name">Sistema Marisquería</div>
+              <span class="project-tag">Java · PDF</span>
+            </div>
+            <div class="project-desc">Automatización de toma de pedidos, control de cocina y generación de reportes de venta en PDF.</div>
           </div>
         </div>
 
         <!-- HABILIDADES -->
         <div class="section">
           <div class="section-title">Habilidades</div>
-          <div>
-            <span class="skill-chip"><span class="bar"></span>Android (Java)</span>
+          <div class="skills-wrap">
+            <span class="skill-chip"><span class="bar"></span>Java / Android</span>
+            <span class="skill-chip"><span class="bar"></span>Python</span>
+            <span class="skill-chip"><span class="bar"></span>Flutter & Dart</span>
             <span class="skill-chip"><span class="bar"></span>Firebase</span>
-            <span class="skill-chip"><span class="bar"></span>Flutter</span>
-            <span class="skill-chip"><span class="bar"></span>Dart</span>
+            <span class="skill-chip"><span class="bar"></span>Supabase</span>
+            <span class="skill-chip"><span class="bar"></span>SQL Server</span>
             <span class="skill-chip"><span class="bar"></span>Redes LAN</span>
             <span class="skill-chip"><span class="bar"></span>Packet Tracer</span>
             <span class="skill-chip"><span class="bar"></span>Soporte IT</span>
-            <span class="skill-chip"><span class="bar"></span>Mantenimiento PC</span>
+            <span class="skill-chip"><span class="bar"></span>Trabajo en equipo</span>
+            <span class="skill-chip"><span class="bar"></span>Comunicación</span>
           </div>
         </div>
 
-        <!-- OTROS -->
+        <!-- CERTIFICADOS E IDIOMAS -->
         <div class="section">
-          <div class="section-title">Otros</div>
+          <div class="section-title">Certificados e Idiomas</div>
           <div class="extra-item">
-            <div class="extra-title">Reconocimientos</div>
-            <div class="extra-value">Fundamentos de Python 1</div>
+            <div class="extra-title">Certificaciones</div>
+            <div class="extra-value">Fundamentos de Scrum (09/2025)</div>
+            <div class="extra-value">Fundamentos de Python 1 (12/2024)</div>
           </div>
           <div class="extra-item">
             <div class="extra-title">Idiomas</div>
             <div class="extra-value">Español — Nativo</div>
+            <div class="extra-value">Inglés — Básico (Lectura técnica)</div>
           </div>
         </div>
 
